@@ -8,8 +8,8 @@ They are intended for **practice / review** (**UVa-style** stdin/stdout problems
 
 ## Naming
 
-- **`(+)` prefix**: Important / tricky problems — worth extra attention, harder to understand, sometimes requires memorization.
-- **No `(+)`**: Regular practice problems.
+- **`($)` prefix**: Important / tricky problems — worth extra attention, harder to understand, sometimes requires memorization.
+- **No `($)`**: Regular practice problems.
 
 
 ## Notes
